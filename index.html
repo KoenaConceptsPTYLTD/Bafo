@@ -471,19 +471,11 @@
             <p style="margin-top:18px"><strong>Nothing is too small.</strong> BAFO appreciates useful contributions and the people who make them possible.</p>
             <a class="btn btn-blue whatsapp-link" data-whatsapp-cta href="#contact">Discuss RDP advocacy or additional support <span aria-hidden="true">↗</span></a>
           </div>
-          <aside class="bank-card" aria-label="BAFO donation banking details">
-            <h3>Banking details for donations</h3>
-            <div class="bank-row"><span>Bank</span><strong>First National Bank (FNB)</strong></div>
-            <div class="bank-row"><span>Account holder</span><strong>BAFO HELPING COMMUNITY NPC</strong></div>
-            <div class="bank-row"><span>Account number</span><strong id="bank-account">63214749575</strong></div>
-            <div class="bank-row"><span>Branch code</span><strong>250655</strong></div>
-            <div class="bank-actions">
-              <button class="btn btn-blue" type="button" id="copy-bank">Copy banking details</button>
-              <a class="btn btn-blue whatsapp-link" data-whatsapp-cta href="#contact">Confirm with BAFO</a>
-            </div>
-            <p class="tax-note"><strong>Tax and donation receipts:</strong> BAFO is registered as a Non-Profit Company. NPC registration alone does not make a donation tax-deductible. A Section 18A receipt may only be issued by an organisation that has the required SARS approval. Please contact BAFO to confirm its current tax-exemption and Section 18A status before treating a donation as tax-deductible.</p>
-            <p class="source-note">For your protection, verify the account name and details with BAFO through its official contact channel before making a first payment. Request an acknowledgement for your contribution.</p>
-            <p class="copy-status" id="copy-status" role="status" aria-live="polite" style="margin:10px 0 0;color:var(--blue-800);font-size:13px"></p>
+          <aside class="bank-card" aria-label="Request verified donation details">
+            <h3>Request verified donation details</h3>
+            <p>For safety, bank transfer details are not displayed on this website until BAFO confirms that they are approved for public publication. Please contact BAFO directly to request verified payment details before making a contribution.</p>
+            <a class="btn btn-blue" href="mailto:bafohelpingc@gmail.com?subject=BAFO%20donation%20enquiry">Email BAFO about donating <span aria-hidden="true">↗</span></a>
+            <p class="tax-note"><strong>Tax and donation receipts:</strong> NPC registration alone does not make a donation tax-deductible. A Section 18A receipt may only be issued by an organisation that has the required SARS approval. Please confirm BAFO’s current tax-exemption and Section 18A status before treating a donation as tax-deductible.</p>
           </aside>
         </div>
       </div>
@@ -605,7 +597,6 @@
           <div class="contact-detail"><strong>Organisation</strong><span>BAFO Helping Community NPC</span></div>
           <div class="contact-detail"><strong>Email</strong><a href="mailto:bafohelpingc@gmail.com">bafohelpingc@gmail.com</a></div>
           <div class="contact-detail"><strong>Address</strong><span>73 Vusimuzi Street, Esangweni, Tembisa, 1632, Gauteng, South Africa</span></div>
-          <div class="contact-detail"><strong>Chairperson</strong><span>Lawrence Mpiyakhe Madidnsa</span></div>
           <div class="contact-detail"><strong>Company registration</strong><span>2026/786025/08</span></div>
           <div class="contact-detail"><strong>Organisation type</strong><span>Registered Non-Profit Company (NPC)</span></div>
         </div>
@@ -659,8 +650,6 @@
       const year = document.getElementById('year');
       const whatsappLinks = document.querySelectorAll('[data-whatsapp-cta]');
       const setupNote = document.getElementById('wa-setup-note');
-      const copyButton = document.getElementById('copy-bank');
-      const copyStatus = document.getElementById('copy-status');
       if (year) year.textContent = String(new Date().getFullYear());
 
       const number = BAFO_WHATSAPP_NUMBER.replace(/\D/g, '');
@@ -689,18 +678,6 @@
           });
         });
         if (setupNote) setupNote.hidden = false;
-      }
-
-      if (copyButton) {
-        copyButton.addEventListener('click', async () => {
-          const details = 'Bank: First National Bank (FNB)\nAccount holder: BAFO HELPING COMMUNITY NPC\nAccount number: 63214749575\nBranch code: 250655';
-          try {
-            await navigator.clipboard.writeText(details);
-            if (copyStatus) copyStatus.textContent = 'Banking details copied.';
-          } catch (error) {
-            if (copyStatus) copyStatus.textContent = 'Copy is not available in this browser. Please select and copy the account details above.';
-          }
-        });
       }
 
       if (toggle && menu) {
