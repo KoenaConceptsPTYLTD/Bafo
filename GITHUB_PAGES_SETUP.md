@@ -1,24 +1,33 @@
-# GitHub Pages launch checklist
+# BAFO GitHub Pages launch checklist
 
-## Account
-- Authenticated GitHub account observed during setup: `KoenaConceptsPTYLTD`.
-- No existing repositories were visible in the connected account at setup time.
+## Repository structure
 
-## Repository
-- Create a new **public, empty** repository named `bafo-helping-community`. Do not initialise it with a README, `.gitignore` or licence.
-- Extract the package and run `scripts/first-push.ps1` from PowerShell in the package root. This creates the local `main` branch and pushes the source and assets to GitHub.
+- Repository: `KoenaConceptsPTYLTD/Bafo`
+- Branch: `main`
+- Keep `index.html` at the repository root.
+- Keep all ten production PNG files in `assets/`; image references in the page use this folder.
+- Deployment workflow: `.github/workflows/deploy.yml`
+- Validation script: `scripts/validate_site.py`
 
-## Pages
-- In Settings → Pages, select **GitHub Actions** as the publishing source.
-- Check the Actions tab. The workflow must show green checks for both validation/build and deployment.
-- Open the URL reported by the `github-pages` environment. Expected URL: `https://koenaconceptsptyltd.github.io/bafo-helping-community/`.
-- Verify the homepage, PNG images, mobile layout, internal links, and contact section from a logged-out/private browser session.
+## Enable and verify Pages
 
-## CI/CD
-- Push to `main` triggers deployment automatically.
-- Manual re-run: Actions → Validate and deploy BAFO website to GitHub Pages → Run workflow.
+1. Open the repository's **Settings → Pages**.
+2. Under **Build and deployment → Source**, select **GitHub Actions**.
+3. Open **Actions** and check that both the validation/build and deployment jobs pass.
+4. Open the URL reported in the `github-pages` environment. The expected project URL is https://koenaconceptsptyltd.github.io/Bafo/.
+5. Test the homepage, all images, navigation, mobile layout and contact section in a private/logged-out browser session.
 
-## After successful validation
-- Save the exact live URL and test date.
-- Ask Free For Charity to confirm whether a South African NPC is eligible. Their published eligibility currently specifies US-based organisations and IRS 501(c)(3) / pre-501(c)(3) status; BAFO should not submit as eligible without written confirmation.
-- Only after a domain is registered, add the exact hostname as `CNAME`, set a custom domain in Settings → Pages, configure DNS, and enable HTTPS.
+## Continuous deployment
+
+A push to `main` automatically starts the workflow. The workflow validates local links and PNG files, builds a clean website artifact, and publishes it using the official GitHub Pages Actions. It can also be run manually from **Actions → Validate and deploy BAFO website to GitHub Pages → Run workflow**.
+
+## Before public launch
+
+- Obtain BAFO's approved WhatsApp contact number and add it to the page before expecting its WhatsApp buttons to open a conversation.
+- Confirm all public copy and organisation particulars with BAFO.
+- Banking details are intentionally not published until BAFO has approved public release.
+- Publish a suitable POPIA privacy notice before collecting personal information online.
+- The march hero is AI-generated illustrative campaign artwork, not a photograph of an actual BAFO march.
+- Do not configure a custom domain until it is registered and connected.
+
+See `CONTENT-REVIEW.md`, `MEDIA-RESEARCH.md`, `ASSET-SOURCES.md` and `LICENSE.txt` for supporting notes.
