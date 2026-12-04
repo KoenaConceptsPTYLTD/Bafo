@@ -28,15 +28,8 @@ Exact-phrase searches were also tried against indexed Instagram, LinkedIn and Fa
 
 Exact-name and handle searches across indexed public web results did not surface a reliable independent bank of BAFO-owned initiative photographs. General image results for Tembisa community work included photographs of other organisations (including Life 4 U Foundation and unrelated corporate or community projects). These are not BAFO photographs and were deliberately excluded to avoid misrepresenting other organisations' work as BAFO activity.
 
-## Assets included in the current website package
+## Current website imagery
 
-- `assets/rdp-housing-march.png` — AI-generated illustrative scene of a peaceful housing-justice march outside the Department of Human Settlements Ekurhuleni Customer Support Centre in Alberton. This is clearly disclosed in the page as illustrative, not a documentary photograph of an actual BAFO march. The shirt logos/signage are generated approximations, not verified BAFO or government branding.
-- `assets/bafo-symbol.png` and `assets/bafo-symbol-white.png` — PNG conversions of provisional globe artwork already used in the earlier site draft. These are not approved official logo files.
-- `assets/community-circle.png`, `assets/engagement-katlehong.png`, `assets/engagement-partnership.png`, `assets/engagement-solidarity.png` — PNG conversions of the earlier vector placeholder illustrations. They are illustrative, not actual event photographs.
-- `design-previews/homepage-concept-01.png` and `design-previews/homepage-concept-02.png` — generated full-page design mockups included as reference files only. They are not used as page content because they contain mock interface text and composite UI; embedding them as live website illustrations would be misleading.
+The public website uses BAFO's circular heart-wreath logo, the 28 supplied community photographs in an image-only gallery, and the high-resolution Alberton campaign illustration in the hero. The Alberton scene is generated campaign artwork and is clearly labelled as such. Documentary community photographs are kept intact and are not AI-regenerated.
 
-## Permissions and next image-gathering step
-
-Before using any real BAFO event photograph publicly, obtain the original file from BAFO or written permission from the copyright holder, plus informed consent from identifiable people shown (and a parent/guardian for children). For third-party press photographs, ask the publication/photographer for reuse permission and a suitable credit line.
-
-The supplied social accounts remain the best leads for real images. A BAFO administrator can download original media from those accounts or share the original photos/video clips directly for a properly sourced gallery.
+Before publication, BAFO should confirm permission and informed consent for identifiable people shown, especially children and people in vulnerable circumstances.
