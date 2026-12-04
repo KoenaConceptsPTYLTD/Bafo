@@ -34,17 +34,37 @@ def dark_fraction_in_centre(image: Image.Image, y: int) -> float:
     return dark / max(total, 1)
 
 def find_edge_bar(image: Image.Image, from_top: bool) -> int:
-    """Return the first image row after a contiguous black margin."""
-    width, height = image.size
+    """Find a sustained transition from black letterboxing into the photo.
+
+    A short non-black interruption (such as a thin white capture line) inside
+    the black margin is ignored; several consecutive content rows are required.
+    """
+    _, height = image.size
     limit = int(height * 0.42)
-    positions = range(0, limit) if from_top else range(height - 1, height - limit - 1, -1)
-    boundary = 0
-    for y in positions:
-        if dark_fraction_in_centre(image, y) >= 0.72:
-            boundary += 1
-        else:
-            break
-    return boundary
+    window = 8
+    min_content_rows = 5
+    if from_top:
+        positions = range(0, max(0, limit - window + 1))
+        row_at = lambda i: i
+    else:
+        positions = range(height - 1, height - limit + window - 2, -1)
+        row_at = lambda i: i
+    flags = {
+        y: dark_fraction_in_centre(image, y) < 0.72
+        for y in range(height - limit - 1, height) if not from_top
+    } if not from_top else {
+        y: dark_fraction_in_centre(image, y) < 0.72
+        for y in range(0, limit)
+    }
+
+    for edge_index in positions:
+        ys = [edge_index + j for j in range(window)] if from_top else [edge_index - j for j in range(window)]
+        if sum(flags.get(y, False) for y in ys) >= min_content_rows:
+            # Return the first sustained photo row rather than a stray bright line.
+            for y in ys:
+                if flags.get(y, False):
+                    return y if from_top else height - 1 - y
+    return 0
 
 def main() -> None:
     for filename in FILES:
