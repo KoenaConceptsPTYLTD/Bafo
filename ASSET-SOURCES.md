@@ -7,7 +7,7 @@
 - `assets/photos/bafo-alberton-housing-rights-march.webp` — high-resolution campaign illustration depicting an RDP housing justice march outside the Gauteng Department of Human Settlements Ekurhuleni Customer Support Centre in Alberton. This is generated illustrative artwork, not a documentary photograph of an actual BAFO march.
 
 ## Community photographs
-- `assets/photos/` — 28 unique photographs supplied for BAFO's community gallery. The website displays all of them without visible captions. Original photographs are not AI-regenerated or altered.
+- `assets/photos/` — 20 selected photographs supplied for BAFO's community gallery. The website displays all of them without visible captions. Original photographs are not AI-regenerated or altered.
 - `assets/brand-reference/` — additional logo and branding concepts retained for reference only; these are not treated as the approved identity.
 
 ## Video

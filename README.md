@@ -12,14 +12,14 @@ This repository contains the static website for BAFO Helping Community NPC.
 The homepage is intentionally concise and image-led:
 - RDP housing justice is the primary focus.
 - A short three-step section explains BAFO's advocacy approach: listen and record, organise community voices, and advocate for answers.
-- The **BAFO in action** gallery showcases all 28 uploaded community photographs without visible captions.
+- The **BAFO in action** gallery showcases 20 selected community photographs without visible captions.
 - The official circular heart-wreath BAFO logo is used throughout.
 - Additional support, donations, partnership and contact details are summarised briefly.
 
 ## Media and branding
 - `assets/brand-reference/2025-09-08-bafo-heart-wreath-logo-concept.jpg` is the established circular heart-wreath identity used on the site.
 - `assets/photos/bafo-alberton-housing-rights-march.webp` is generated campaign artwork showing a peaceful RDP housing march in Alberton. It is disclosed as campaign artwork, not an actual event photograph.
-- `assets/photos/` contains 28 community photographs. Originals are retained without AI alteration.
+- `assets/photos/` contains 20 selected community photographs. Originals are retained without AI alteration.
 - `assets/videos/2026-10-11-bafo-community-video.mp4` is stored but not embedded pending review.
 
 ## Contact and publication checks

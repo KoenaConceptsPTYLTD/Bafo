@@ -9,9 +9,9 @@ The 4 December upload contained repeated copies of a number of media files. Exac
 BAFO's established identity is the circular multicolour heart-wreath mark with the wordmark **bafo helping community**. The site now uses the supplied heart-wreath image from `assets/brand-reference/2025-09-08-bafo-heart-wreath-logo-concept.jpg` in the header, footer and favicon. The earlier blue globe symbol was provisional and has been removed from public-facing use.
 
 ## Community photographs
-There are 28 unique JPG photographs in `assets/photos/`. The website's **BAFO in action** section displays all 28 as an image-only masonry gallery, without visible captions or descriptions.
+There are 20 unique JPG photographs in `assets/photos/`. The website's **BAFO in action** section displays 20 as an image-only masonry gallery, without visible captions or descriptions.
 
-Six photographs were cropped to remove black letterboxing and unused phone/social-video capture margins: the event-speaker screenshot, social-video screenshot, community meal-service image, housing-advocacy demonstration group, housing-advocacy placards, and outdoor BAFO member portrait. The edits are edge crops only; people, signs and documentary scene content were not regenerated or retouched. The previous source versions remain available in Git history.
+Eight photographs have been removed from the public gallery and repository at BAFO's direction: the social-video screenshot; five individual or small-group member portraits/outreach images; the housing-advocacy demonstration group portrait; and the community-member wheelchair portrait. The remaining 20 photographs are retained for the public gallery.
 
 Alternative brand designs are retained in `assets/brand-reference/` for reference and are not used as the official identity.
 
