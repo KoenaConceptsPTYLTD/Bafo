@@ -23,7 +23,8 @@ The homepage is intentionally concise and image-led:
 - `assets/videos/2026-10-11-bafo-community-video.mp4` is stored but not embedded pending review.
 
 ## Contact and publication checks
-- BAFO's confirmed WhatsApp number has not yet been supplied. The WhatsApp call to action remains inactive until the number is confirmed.
+- Confirmed WhatsApp contact: +27 82 539 8358. The website's WhatsApp links open a pre-filled RDP housing enquiry.
+- Planned email address: info@bafohc.org.za. Keep it off the public website until the domain is finalised and the mailbox is active.
 - Banking details are not published until BAFO approves their public release.
 - Confirm consent/permission to publish identifiable people in the photographs, especially children and people whose circumstances may be sensitive.
 - The website currently contains a short safety notice, not a complete POPIA privacy notice. BAFO should approve and publish the full notice before collecting personal information online.
