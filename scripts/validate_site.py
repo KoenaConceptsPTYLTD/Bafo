@@ -64,15 +64,19 @@ def main() -> int:
         if not path.exists():
             errors.append(f"Missing local reference on <{tag}>: {ref}")
 
+    supported_image_types = {".png", ".jpg", ".jpeg", ".webp"}
     for src, alt in parser.images:
-        if not src.lower().endswith(".png"):
-            errors.append(f"Non-PNG image reference: {src}")
+        if Path(urlparse(src).path).suffix.lower() not in supported_image_types:
+            errors.append(f"Unsupported image format: {src}")
         if alt is None:
             errors.append(f"Image is missing its alt attribute: {src}")
 
-    pngs = sorted(ASSETS.glob("*.png"))
-    if not pngs:
-        errors.append("No PNG assets found in assets/")
+    image_assets = sorted(
+        p for p in ASSETS.rglob("*")
+        if p.is_file() and p.suffix.lower() in supported_image_types
+    )
+    if not image_assets:
+        errors.append("No supported image assets found in assets/")
     if list(ASSETS.rglob("*.svg")):
         errors.append("SVG assets remain in assets/")
 
@@ -85,8 +89,8 @@ def main() -> int:
     print("BAFO website validation passed.")
     print(f" - HTML parsed successfully ({len(parser.ids)} unique IDs)")
     print(f" - Local references checked ({len(parser.references)})")
-    print(f" - PNG images checked ({len(parser.images)})")
-    print(f" - PNG assets available ({len(pngs)})")
+    print(f" - Website images checked ({len(parser.images)})")
+    print(f" - Supported image assets available ({len(image_assets)})")
     return 0
 
 
